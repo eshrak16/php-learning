@@ -13,5 +13,5 @@ class Manager extends Employee{
 $manager1 = new Manager();
 $manager1->showSalary();
 $manager1->displaySalary();
-echo $manager1->displaySalary();
+
 ?>

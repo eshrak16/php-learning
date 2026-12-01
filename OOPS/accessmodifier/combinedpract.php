@@ -3,13 +3,13 @@ class Employee{
     public $name;
     protected $salary;
     private $employerId;
-    public function __construct(){
+    public function __construct($name, $salary, $employerId){
         echo "object created sucessfully!";
-        $this->name;
-        $this->salary;
-        $this->employerId;
+        $this->name = $name;
+        $this->salary = $salary;
+        $this->employerId = $employerId;
     }
-    public function displayDetails(){
+    public function displaySalary(){
         echo "Name : " . $this->name . "<br>";
         echo "Salary : ". $this->salary ."<br>";
         echo "Employee id: ". $this->employerId ."<br>";
@@ -20,7 +20,12 @@ class Manager extends Employee{
         echo "Manager salary : ". $this->salary ."<br>";
     }
 }
-$manager1 = new Employee();
-$manager1->displayDetails();
+
+
+$employee1 = new Employee("eshrak",322222,2345);
+$employee1->displaySalary();
+$manager2 = new Manager("faisal",23445,345);
+$manager2->displayManagerSalary();
+$manager2->displaySalary();
 
 ?>
